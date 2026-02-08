@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "839048599921",
+    "project_id": "cuaderno-caza-196af",
+    "storage_bucket": "cuaderno-caza-196af.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:839048599921:android:d0f5f4b659319346933ed0",
+        "android_client_info": {
+          "package_name": "com.example.cuaderno_caza"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAgfVbuOI5rXFj-jBtScD6ErW1GRgIWaqU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
